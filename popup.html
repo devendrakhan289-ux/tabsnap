@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TabSnap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>TabSnap</h1>
+    <p class="subtitle">标签页快照 · 本地保存，不上传</p>
+  </header>
+
+  <main>
+    <div class="actions">
+      <button id="saveBtn" class="btn btn-primary" type="button">保存当前窗口</button>
+      <button id="dedupeBtn" class="btn btn-secondary" type="button">查重并关闭重复</button>
+    </div>
+
+    <div class="search-row">
+      <input
+        id="searchInput"
+        class="search-input"
+        type="search"
+        placeholder="搜索快照名称、标签标题或网址…"
+        autocomplete="off"
+        spellcheck="false"
+      >
+    </div>
+
+    <p id="statusLine" class="status" role="status" aria-live="polite"></p>
+
+    <div id="snapshotList" class="snapshot-list"></div>
+  </main>
+
+  <footer id="footerStats" class="app-footer">快照：0 个 · 标签：0 个</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

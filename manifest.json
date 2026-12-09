@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TabSnap - 标签页快照管理器",
+  "version": "1.0.0",
+  "description": "Save, restore, dedupe and export tab sessions locally. No account, no server.",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TabSnap"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
