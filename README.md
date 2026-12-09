@@ -35,7 +35,7 @@ Requires Chrome / Edge / any Chromium browser. No extra setup.
 - `manifest.json` — MV3 manifest (permissions: `tabs`, `storage`)
 - `popup.html` / `popup.css` / `popup.js` — popup UI and all logic
 - `background.js` — service worker, seeds empty storage on install
-- `icons/` — PNG icons generated locally (see note below)
+- `icons/` — PNG icons (icon16/48/128)
 
 ## Testing
 
@@ -45,9 +45,9 @@ Requires Chrome / Edge / any Chromium browser. No extra setup.
 
 The two DeepSeek code-generation calls for this project hit the model's token budget on reasoning before producing text; the working code was produced by splitting the build into two calls (main files, then completion) and fixing the seams by hand — the async-listener fix and the CSS/JS class alignment are documented in the commit history, not hidden.
 
-## Note on icons
+## Icons
 
-The extension loads and works without a custom icon (Chrome shows its default). Custom PNG icons are generated in `icons/` locally; they are not in this repo yet because the GitHub push path used here accepts UTF-8 text only. Before the Devpost submission, upload `icons/icon16.png`, `icon48.png`, `icon128.png` via the GitHub web UI and re-add the `"icons"` block to `manifest.json`.
+Custom PNG icons live in `icons/` and are referenced from `manifest.json`.
 
 ## Privacy
 
